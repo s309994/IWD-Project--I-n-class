@@ -1,0 +1,13 @@
+a.brand-link{
+    font-family: "Bangers", system-ui;
+    font-weight: 400;
+    font-style: normal;
+}
+
+#home-page .jumbotron {
+    background-image: url('../images/jumbotron.jpg');
+    background-position: center center;
+    background-repeat: no-repeat;
+    background-size: cover;
+
+}

@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1.0, user-scalable=no">
+        <meta charset="utf-8"/>
+        <title>Table</title>
+        <script src="https://cdn.tailwindcss.com"></script>
+
+        <style>
+            thead {color:rgb(229, 156, 61)}
+            tbody {color:burlywood}
+            tfoot {color:cornflowerblue}
+
+            table, th, td {
+                border: 1px solid blue;
+            }
+        </style>
+
+    </head>
+
+    <body>
+        <table>
+            <thead>
+                <tr>
+                    <th>Restaurant</th>
+                    <th>Tripadvisor rating</th>
+                    <th>Website</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td>Kwan Thai</td>
+                    <td>4.4/5</td>
+                    <td><a href="https://www.kwan-thai-restaurant.co.uk/" target="_blank">Website</a></td>
+                </tr>
+                <tr>
+                    <td>Ocean Fish Platter</td>
+                    <td>4.8/5</td>
+                    <td><a href="https://oceanfishplatter.co.uk/" target="_blank">Website</a></td>
+                </tr>
+            </tbody>
+            <tfoot>
+                <tr>
+                    <td>Best place to eat</td>
+                    <td>Ocean Fish Platter</td>
+                    <td><a href="https://oceanfishplatter.co.uk/" target="_blank">Website</a></td>
+                </tr>
+            </tfoot>
+
+        </table>
+
+    </body>
+</html>
